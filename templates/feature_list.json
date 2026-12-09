@@ -1,0 +1,12 @@
+{
+  "project": "{{PROJECT_NAME}}",
+  "description": "{{PROJECT_DESCRIPTION}} Lanes and stages are in docs/lanes.md.",
+  "rules": {
+    "one_feature_in_progress_per_developer": true,
+    "max_retry_cycles": 3,
+    "valid_status": ["pending", "in_progress", "done", "blocked"],
+    "valid_lanes": ["feat", "fix", "refactor", "perf", "test", "ci", "build", "docs", "style", "chore"],
+    "lanes_without_spec": ["test", "docs", "style", "chore"]
+  },
+  "features_by_developer": {}
+}

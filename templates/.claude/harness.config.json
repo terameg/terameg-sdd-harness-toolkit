@@ -1,0 +1,13 @@
+{
+  "toolkitVersion": "{{TOOLKIT_COMMIT}}",
+  "codeDirs": ["src/"],
+  "testFilePatterns": [
+    "**/*.spec.ts",
+    "**/*.test.ts",
+    "**/*.spec.tsx",
+    "**/*.test.tsx",
+    "e2e/**",
+    "test/**"
+  ],
+  "prismaGuard": false
+}
